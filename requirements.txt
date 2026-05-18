@@ -1,0 +1,6 @@
+numpy
+pillow
+opencv-python
+pandas
+pybind11
+tqdm

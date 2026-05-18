@@ -1,0 +1,1 @@
+This version of the Pathology SDK is subject to terms of a commercial license.
