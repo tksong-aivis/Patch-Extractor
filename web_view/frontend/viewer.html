@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WSI Web Viewer</title>
+  <link rel="stylesheet" href="/static/css/viewer.css">
+  <script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
+</head>
+<body>
+  <main class="viewer-shell">
+    <section class="topbar">
+      <div class="topbar-main">
+        <a class="back-link" href="/">← WSI 목록</a>
+        <h1>WSI Web Viewer</h1>
+        <p id="slide-name">Loading slide...</p>
+      </div>
+      <div class="status-panel" aria-live="polite">
+        <span id="coord-display">x: -, y: -</span>
+        <span id="zoom-display">zoom: -</span>
+        <button id="download-button" type="button" disabled>Download 4096 PNG</button>
+      </div>
+    </section>
+
+    <section class="viewer-stage">
+      <div id="openseadragon-viewer"></div>
+      <div id="patch-overlay" hidden></div>
+      <div id="cursor-coord" class="cursor-coord" hidden></div>
+      <div id="message" class="message" hidden></div>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/viewer.js"></script>
+</body>
+</html>

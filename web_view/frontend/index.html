@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WSI 선택</title>
+  <link rel="stylesheet" href="/static/css/browse.css">
+</head>
+<body>
+  <main class="browse-shell">
+    <header class="browse-header">
+      <h1>WSI Web Viewer</h1>
+      <p>작업할 Whole Slide Image를 선택하세요.</p>
+    </header>
+
+    <section class="browse-content">
+      <p id="browse-status" class="browse-status">WSI 목록을 불러오는 중...</p>
+      <ul id="slide-list" class="slide-list" hidden></ul>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/browse.js"></script>
+</body>
+</html>
